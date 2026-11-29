@@ -310,7 +310,7 @@
     "items": [
       [
         "run-llama/llama_index",
-        "53K",
+        "53.1K",
         11,
         "agent workflows · MCP schemas · Bedrock reasoning · retries"
       ],
@@ -346,5 +346,5 @@
       ]
     ]
   },
-  "updatedAt": "2026-11-28"
+  "updatedAt": "2026-11-29"
 }
