@@ -316,13 +316,13 @@
       ],
       [
         "modelcontextprotocol/servers",
-        "92.3K",
+        "92.4K",
         1,
         "listed the OpenCTI MCP server"
       ],
       [
         "lightpanda-io/browser",
-        "42.7K",
+        "42.8K",
         1,
         "Escape closes the topmost modal dialog"
       ],
@@ -346,5 +346,5 @@
       ]
     ]
   },
-  "updatedAt": "2026-11-29"
+  "updatedAt": "2026-11-30"
 }
