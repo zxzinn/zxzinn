@@ -53,7 +53,7 @@ Private monorepo counters updated 2026-12-01 (UTC). Counts cover authored merged
 <!-- private-stats:end -->
 
 <!-- public-stats:start -->
-Public GitHub counters updated 2026-11-30 (UTC).
+Public GitHub counters updated 2026-12-01 (UTC).
 <!-- public-stats:end -->
 
 ---
