@@ -316,7 +316,7 @@
       ],
       [
         "modelcontextprotocol/servers",
-        "92.4K",
+        "92.5K",
         1,
         "listed the OpenCTI MCP server"
       ],
@@ -328,7 +328,7 @@
       ],
       [
         "open-telemetry/opentelemetry-js",
-        "3.5K",
+        "3.6K",
         1,
         "gRPC insecure-connection guidance"
       ],
@@ -346,5 +346,5 @@
       ]
     ]
   },
-  "updatedAt": "2026-12-01"
+  "updatedAt": "2026-12-02"
 }
