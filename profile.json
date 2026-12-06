@@ -310,13 +310,13 @@
     "items": [
       [
         "run-llama/llama_index",
-        "53.1K",
+        "53.2K",
         11,
         "agent workflows · MCP schemas · Bedrock reasoning · retries"
       ],
       [
         "modelcontextprotocol/servers",
-        "92.5K",
+        "92.6K",
         1,
         "listed the OpenCTI MCP server"
       ],
@@ -346,5 +346,5 @@
       ]
     ]
   },
-  "updatedAt": "2026-12-05"
+  "updatedAt": "2026-12-06"
 }
