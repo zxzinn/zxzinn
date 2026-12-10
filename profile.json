@@ -322,7 +322,7 @@
       ],
       [
         "lightpanda-io/browser",
-        "43K",
+        "43.1K",
         1,
         "Escape closes the topmost modal dialog"
       ],
@@ -346,5 +346,5 @@
       ]
     ]
   },
-  "updatedAt": "2026-12-09"
+  "updatedAt": "2026-12-10"
 }
