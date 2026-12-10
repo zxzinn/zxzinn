@@ -162,14 +162,14 @@
     ]
   },
   "metrics": {
-    "caption": "ONE PRIVATE MONOREPO · AS OF 2026-12-09",
+    "caption": "ONE PRIVATE MONOREPO · AS OF 2026-12-10",
     "items": [
       [
-        "5,567",
+        "5,606",
         "merged PRs authored"
       ],
       [
-        "3,908",
+        "3,928",
         "tracked issues"
       ],
       [
@@ -185,7 +185,7 @@
         "ADRs"
       ],
       [
-        "125",
+        "126",
         "bilingual docs"
       ]
     ]
