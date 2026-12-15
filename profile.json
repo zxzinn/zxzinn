@@ -322,7 +322,7 @@
       ],
       [
         "lightpanda-io/browser",
-        "43.2K",
+        "43.3K",
         1,
         "Escape closes the topmost modal dialog"
       ],
@@ -334,7 +334,7 @@
       ],
       [
         "vercel/ai-elements",
-        "2.5K",
+        "2.6K",
         1,
         "prompt input form submission and reset"
       ],
@@ -346,5 +346,5 @@
       ]
     ]
   },
-  "updatedAt": "2026-12-14"
+  "updatedAt": "2026-12-15"
 }
