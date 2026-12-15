@@ -12,7 +12,7 @@ I work on AI platforms: agent runtimes, LLM gateways, authorization, sandboxed e
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/metrics-dark.svg">
-  <img alt="5,749 merged PRs authored, 3,972 tracked issues, 46 workspace packages, 6 deployable apps, 36 ADRs, 127 bilingual docs in one private monorepo as of 2026-12-14" src="assets/metrics-light.svg" width="100%">
+  <img alt="5,797 merged PRs authored, 4,019 tracked issues, 46 workspace packages, 6 deployable apps, 36 ADRs, 127 bilingual docs in one private monorepo as of 2026-12-15" src="assets/metrics-light.svg" width="100%">
 </picture>
 
 Some of the problems I've been working through on this project:
@@ -49,7 +49,7 @@ At MaiAgent I worked on the migration from LlamaIndex to LangChain/LangGraph, an
 </p>
 
 <!-- private-stats:start -->
-Private monorepo counters updated 2026-12-14 (UTC). Counts cover authored merged PRs and all issues since repository creation, workspace package/app manifests, numbered ADRs, and paired bilingual documents under docs/ (excluding README indexes).
+Private monorepo counters updated 2026-12-15 (UTC). Counts cover authored merged PRs and all issues since repository creation, workspace package/app manifests, numbered ADRs, and paired bilingual documents under docs/ (excluding README indexes).
 <!-- private-stats:end -->
 
 <!-- public-stats:start -->
