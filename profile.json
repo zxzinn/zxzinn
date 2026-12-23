@@ -310,7 +310,7 @@
     "items": [
       [
         "run-llama/llama_index",
-        "53.3K",
+        "53.4K",
         11,
         "agent workflows · MCP schemas · Bedrock reasoning · retries"
       ],
@@ -322,7 +322,7 @@
       ],
       [
         "lightpanda-io/browser",
-        "43.6K",
+        "43.7K",
         1,
         "Escape closes the topmost modal dialog"
       ],
@@ -346,5 +346,5 @@
       ]
     ]
   },
-  "updatedAt": "2026-12-22"
+  "updatedAt": "2026-12-23"
 }
