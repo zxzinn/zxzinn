@@ -316,7 +316,7 @@
       ],
       [
         "modelcontextprotocol/servers",
-        "93.1K",
+        "93.2K",
         1,
         "listed the OpenCTI MCP server"
       ],
@@ -346,5 +346,5 @@
       ]
     ]
   },
-  "updatedAt": "2026-12-24"
+  "updatedAt": "2026-12-25"
 }
